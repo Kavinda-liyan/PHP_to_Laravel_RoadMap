@@ -9,6 +9,7 @@ include 'Tutorials/functions.php';
 include 'Tutorials/date_time.php';
 include 'Tutorials/array_functions/array_functions.php';
 include 'Tutorials/array_functions/array_sorting.php';
+include 'Tutorials/array_functions/array_destructure.php';
 
 //Activities
 
