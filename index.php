@@ -5,11 +5,13 @@
 #include 'Tutorials/operators.php';
 #include 'Tutorials/loops.php';
 #include 'Tutorials/conditional_statemets_and_switchs.php';
-include 'Tutorials/functions.php';
-include 'Tutorials/date_time.php';
-include 'Tutorials/array_functions/array_functions.php';
-include 'Tutorials/array_functions/array_sorting.php';
-include 'Tutorials/array_functions/array_destructure.php';
+#include 'Tutorials/functions.php';
+#include 'Tutorials/date_time.php';
+#include 'Tutorials/array_functions/array_functions.php';
+#include 'Tutorials/array_functions/array_sorting.php';
+#include 'Tutorials/array_functions/array_destructure.php';
+#include "Tutorials/error_handling.php";
+include "Tutorials/file_systems/directory.php";
 
 //Activities
 
